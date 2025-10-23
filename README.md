@@ -17,3 +17,4 @@
 ## Tugas
 <img width="1920" height="1200" alt="Screenshot 2025-10-23 131348" src="https://github.com/user-attachments/assets/53b15ab9-5929-44b2-97c3-ef3d0c65131d" />
 
+<img width="1920" height="1200" alt="Screenshot 2025-10-23 133313" src="https://github.com/user-attachments/assets/33da3a16-1e95-46e3-93e7-d118815644a9" />
