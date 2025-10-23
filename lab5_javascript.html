@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 5 - Pengenalan JavaScript</title>
+  <script src="eksternal.js"></script>
+</head>
+<body>
+  <h1>Pengenalan JavaScript</h1>
+  <h3>Contoh document.write dan console.log</h3>
+
+  <script>
+    document.write("<b>Hello World dari JavaScript internal!</b><br>");
+    console.log("Hello World dari console!");
+
+    window.alert("Selamat datang di praktikum JavaScript!");
+
+    let nama = prompt("Masukkan nama kamu:");
+    document.write("Halo, " + nama + "!<br>");
+
+    function sapa() {
+      alert("Halo " + nama + ", ini dari fungsi sapa().");
+    }
+  </script>
+
+  <button onclick="sapa()">Klik untuk Sapa</button>
+
+  <hr>
+  <h3>Contoh Operasi Aritmatika dan Kondisi</h3>
+  <script>
+    let a = 8;
+    let b = 4;
+    document.write("a = " + a + ", b = " + b + "<br>");
+    document.write("Penjumlahan: " + (a + b) + "<br>");
+    document.write("Perkalian: " + (a * b) + "<br>");
+    
+    if (a > b) {
+      document.write("a lebih besar dari b<br>");
+    } else {
+      document.write("b lebih besar dari a<br>");
+    }
+
+    let nilai = 85;
+    switch(true) {
+      case (nilai >= 90):
+        document.write("Nilai A<br>");
+        break;
+      case (nilai >= 80):
+        document.write("Nilai B<br>");
+        break;
+      default:
+        document.write("Nilai C<br>");
+    }
+  </script>
+</body>
+</html>

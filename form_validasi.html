@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validasi Form dengan JavaScript</title>
+</head>
+<body>
+  <h2>Form Validasi</h2>
+  <form onsubmit="return validasi()">
+    <label>Nama:</label>
+    <input type="text" id="nama"><br><br>
+
+    <label>Email:</label>
+    <input type="email" id="email"><br><br>
+
+    <input type="submit" value="Kirim">
+  </form>
+
+  <script>
+    function validasi() {
+      let nama = document.getElementById("nama").value;
+      let email = document.getElementById("email").value;
+
+      if (nama === "" || email === "") {
+        alert("Semua field harus diisi!");
+        return false;
+      }
+
+      alert("Form berhasil dikirim!");
+      return true;
+    }
+  </script>
+</body>
+</html>
